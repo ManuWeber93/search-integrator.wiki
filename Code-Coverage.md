@@ -1,0 +1,1 @@
+For code coverage, c8 (https://www.npmjs.com/package/c8?activeTab=readme) is used. C8 generates an HTML report as well as a text report in the console. In these reports, it is evident which functions, lines, and statements have been executed or not. For TypeScript support, source mapping is utilized. The configuration for c8 is controlled through the .nycrc.json file.
