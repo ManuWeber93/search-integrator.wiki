@@ -12,10 +12,10 @@ lint-staged executes commands for each file that is staged. The commands to be e
 
 ```
 "lint-staged": {
-    "./src/**/*.{js,ts,html,css,json}": [
+    "./src/**/*.{ts,css,json}": [
       "npx prettier --write"
     ],
-    "./src/**/*.{js,ts}": [
+    "./src/**/*.ts": [
       "npx eslint --fix"
     ]
   }
